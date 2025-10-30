@@ -1,0 +1,12 @@
+- Amati perbedaan antara fungsi void yang hanya melakukan tugas tanpa mengembalikan
+nilai dan fungsi non-void yang menghasilkan keluaran.
+- Diskusikan kapan lebih efektif menggunakan fungsi void dibandingkan fungsi yang
+mengembalikan nilai.
+
+Perbedanan void dan non-void adalah dibagian tuags akhrinya. 
+Void tidak mengembalikan nilai, hanya melakukan tugas.
+Sedangkan, non-vooid seperti int main, iitu mengembalikan nilai.
+
+Efektif menggunakan void jika memang hanya perlu mengeksekusi,
+tetpai jika diperlukan untuk melakukan tindakan dan memberikan nilai balik,
+gunakan non-void
